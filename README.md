@@ -1,7 +1,7 @@
 ## 🧰 Languages & tools
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,ts,js,kotlin,nodejs,firebase,postgresql,prisma,redux,androidstudio,xcode,git,linux,php" alt="Tech stack" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,ts,js,kotlin,nodejs,firebase,postgresql,prisma,redux,androidstudio,git,linux,php" alt="Tech stack" /></a>
 </p>
 
 ## 📊 GitHub stats
